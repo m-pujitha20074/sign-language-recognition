@@ -1,6 +1,6 @@
 import pandas as pd
-from tensorflow import keras
-from tensorflow.keras import layers
+import keras
+from keras import layers
 
 # Load data: first column is the label, the other 784 are pixels
 train = pd.read_csv("data/sign_mnist_train.csv")
